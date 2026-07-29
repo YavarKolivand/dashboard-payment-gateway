@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Vazir", sans-serif;
+}
+
+@font-face {
+    font-family: "Vazir";
+    src: url("/public/fonts/Vazir-Medium.woff2" )  format("woff2")
+    url("/public/fonts/Vazir-Medium.woff")  format("woff"),
+    url("/public/fonts/Vazir-Medium.ttf")  format("ttf");
+    font-weight: 500;
+}
