@@ -34,4 +34,4 @@ Users can view payment-related information through a clean interface and visuali
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/payment-gateway-ui.git
+git clone https://github.com/YavarKolivand/dashboard-payment-gateway.git
