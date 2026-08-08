@@ -1,4 +1,4 @@
-## Payment project
+# 💳 Payment Gateway UI
 
 A modern and responsive payment gateway interface built with React.  
 This project is a front-end simulation of a payment gateway dashboard and does not connect to any real payment service.
@@ -20,6 +20,7 @@ This project is a front-end simulation of a payment gateway dashboard and does n
 - Tailwind CSS
 - Vite
 - JavaScript
+- Git & GitHub
 
 ## 📌 Project Overview
 
@@ -27,6 +28,8 @@ This project is a front-end implementation of a simple payment gateway dashboard
 Users can view payment-related information through a clean interface and visualize data with charts.
 
 > Note: This project is only a UI implementation and is not connected to any real payment gateway or transaction system.
+
+## 📂 Installation
 
 Clone the repository:
 
